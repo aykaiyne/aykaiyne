@@ -14,6 +14,7 @@
 I am computer science and software engineering Student. I enjoy solving complex problems, developing efficient software solutions, and exploring emerging technologies.
 
 - Interested in artificial intelligence, cybersecurity and software engineering.
+- Interested in cybersecurity, network security, and secure application development.
 - Experienced in object-oriented programming and algorithm design.
 - Exploring automation and software architecture.
 - Continuously expanding my technical knowledge.
@@ -38,7 +39,8 @@ I am computer science and software engineering Student. I enjoy solving complex 
 | Field | Focus |
 | --- | --- |
 | Software Engineering | Scalable and maintainable applications |
-| Artificial Intelligence | Intelligent systems and automation |
+| Artificial Intelligence | Intelligent systems and machine learning |
+| Cybersecurity | Network security, cryptography and secure software development |
 | Computer Science | Algorithms and data structures |
 | Software Architecture | Efficient system design |
 | Automation | Scripting and process optimization |
