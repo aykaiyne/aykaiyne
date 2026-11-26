@@ -45,28 +45,4 @@ I am computer science and software engineering Student. I enjoy solving complex 
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" width="48%"/>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true" width="40%"/>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-dark&hide_border=true" width="100%"/>
-</div>
-
----
-
-<div align="center">
-  <i>Always learning. Always building. Always improving.</i>
-  <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" width="100%"/>
-</div>
+#
