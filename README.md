@@ -11,9 +11,9 @@
 
 ## About Me
 
-I am a passionate developer with a background in computer science and software engineering. I enjoy solving complex problems, developing efficient software solutions, and exploring emerging technologies.
+I am computer science and software engineering Student. I enjoy solving complex problems, developing efficient software solutions, and exploring emerging technologies.
 
-- Interested in artificial intelligence and software engineering.
+- Interested in artificial intelligence, cybersecurity and software engineering.
 - Experienced in object-oriented programming and algorithm design.
 - Exploring automation and software architecture.
 - Continuously expanding my technical knowledge.
